@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Assiette
+Comment=Turn a weight goal into daily calories and simple recipes
+Exec=assiette %f
+Icon=assiette
+Terminal=false
+Categories=Utility;
+StartupWMClass=assiette
